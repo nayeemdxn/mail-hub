@@ -20,7 +20,7 @@ Mail Hub lets you add Gmail, Yahoo, Outlook, iCloud and domain mail accounts in 
 
 Latest version: **v20** (Android APK, 2.8 MB)
 
-The APK is not in this repository yet. This section will link to the file in [`releases/`](releases/) when it is uploaded.
+Download Mail Hub v20 APK: https://github.com/nayeemdxn/mail-hub/releases/download/v20/mail-hub-v20.apk
 
 SHA-256 (v20):
 
